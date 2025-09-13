@@ -1,0 +1,27 @@
+{
+  "name": "echarts-viewer",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview",
+    "type-check": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "echarts": "^6.0.0",
+    "vue": "^3.4.0",
+    "vue3-xm": "^0.1.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.6.2",
+    "@vue/tsconfig": "^0.8.1",
+    "typescript": "^5.9.2",
+    "vite": "^5.1.0",
+    "vue-tsc": "^3.0.7"
+  }
+}
